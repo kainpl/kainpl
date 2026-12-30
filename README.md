@@ -18,7 +18,7 @@
 
 ## About me
 
-- 🖨️ I run a farm of Bambu Lab printers and volunteer with **[DrukArmy](https://drukarmy.org.ua/ua/about-us)** —
+- 🖨️ I run a farm of Bambu Lab printers and volunteer with **[PrintArmy](https://drukarmy.org.ua/ua/about-us)** —
   Ukraine's largest volunteer 3D-printing effort for the front line — printing, and running the FPV direction as
   senior curator.
 - 🛠️ Batches, deadlines and a farm that has to keep moving around the clock did not fit any off-the-shelf tool, so I
@@ -45,12 +45,13 @@ AGPL-3.0, no paid tiers, no pro edition — and has grown into a handful of repo
 |---|---|---|
 | **[BamDude](https://github.com/kainpl/bamdude)** | The core. Print archive, per-printer queues plus an AutoQueue that routes jobs across the farm, a Telegram bot you can hold a conversation with, orders, products and stock, cameras, energy per print, AI failure detection. Python / FastAPI + React; Docker, a Windows installer or a native install. | [![Stars](https://img.shields.io/github/stars/kainpl/bamdude?style=flat-square&logo=github)](https://github.com/kainpl/bamdude/stargazers) [![Release](https://img.shields.io/github/v/release/kainpl/bamdude?style=flat-square)](https://github.com/kainpl/bamdude/releases) [![Docker pulls](https://img.shields.io/docker/pulls/kainpl/bamdude?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/kainpl/bamdude) |
 | **[BamDude Bridge](https://github.com/kainpl/bamdude-bridge)** | A small Windows desktop app (Tauri). Takes sliced plates from Bambu Studio into the BamDude library and reaches hardware the server cannot, such as a Niimbot label printer on USB. | [![Release](https://img.shields.io/github/v/release/kainpl/bamdude-bridge?style=flat-square)](https://github.com/kainpl/bamdude-bridge/releases) |
-| **[OrcaBamDude](https://github.com/kainpl/orca-bamdude)** | An OrcaSlicer plugin that sends sliced plates to a BamDude farm over its HTTP API — so it also works across a reverse proxy or from outside the farm's LAN. In development. | [![Pre-release](https://img.shields.io/github/v/release/kainpl/orca-bamdude?include_prereleases&style=flat-square)](https://github.com/kainpl/orca-bamdude/releases) |
-| **[platenest](https://github.com/kainpl/platenest)** | Dense nesting of parts onto build plates by their real outline — small parts go into the holes and hollows of larger ones — plus a Bambu project 3MF writer. The engine behind BamDude's *Assemble project*. | [![PyPI](https://img.shields.io/pypi/v/platenest?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/platenest/) |
+| **[OrcaBamDude](https://github.com/kainpl/orca-bamdude)** | An OrcaSlicer plugin that sends sliced plates to a BamDude farm over its HTTP API — so it also works across a reverse proxy or from outside the farm's LAN. The farm's printers, their cameras and controls show up on OrcaSlicer's own Device tab. | [![Release](https://img.shields.io/github/v/release/kainpl/orca-bamdude?style=flat-square)](https://github.com/kainpl/orca-bamdude/releases) |
+| **[platenest](https://github.com/kainpl/platenest)** | Dense nesting of parts onto build plates by their real outline — small parts go into the holes and hollows of larger ones — plus a Bambu project 3MF writer. For Python, and in TypeScript for browsers and Node. The engine behind BamDude's *Assemble project* and PlateNest online. | [![PyPI](https://img.shields.io/pypi/v/platenest?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/platenest/) [![npm](https://img.shields.io/npm/v/platenest?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/platenest) |
+| **[PlateNest online](https://github.com/kainpl/platenest.bamdude.top)** | Free STL nesting right in the browser, at [platenest.bamdude.top](https://platenest.bamdude.top/): drop your parts, choose a printer — not only a Bambu Lab one — and download the filled plates as a project for Bambu Studio or OrcaSlicer. No account, and your files are not uploaded. React + TypeScript, in English and Ukrainian. | [![Open](https://img.shields.io/badge/Open-platenest.bamdude.top-2dd4bf?style=flat-square)](https://platenest.bamdude.top/) |
 | **[embedded-postgres](https://github.com/kainpl/embedded-postgres)** | PostgreSQL server binaries as a pip-installable wheel for Linux, macOS and Windows, with a small Python layer to init, start and stop it. BamDude's bundled database. | [![PyPI](https://img.shields.io/pypi/v/embedded-postgres?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/embedded-postgres/) |
-| **[embedded-nats](https://github.com/kainpl/embedded-nats)** | The NATS server with JetStream and Object Store as a platform wheel. The bundled broker of BamDude's local preview service. | [![PyPI](https://img.shields.io/pypi/v/embedded-nats?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/embedded-nats/) |
+| **[embedded-nats](https://github.com/kainpl/embedded-nats)** | The NATS server with JetStream and Object Store as a platform wheel. The bundled broker between BamDude and its local workers: previews, 3MF analysis, project assembly, part renders. | [![PyPI](https://img.shields.io/pypi/v/embedded-nats?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/embedded-nats/) |
 | **[orca-slicer-api](https://github.com/kainpl/orca-slicer-api)** | Server-side slicing sidecar for OrcaSlicer and Bambu Studio; our fork of [AFKFelix/orca-slicer-api](https://github.com/AFKFelix/orca-slicer-api). | |
-| **[bamdude.top](https://github.com/kainpl/bamdude.top)** · **[docs.bamdude.top](https://github.com/kainpl/docs.bamdude.top)** | The [landing page](https://bamdude.top/) (Astro) and the [documentation site](https://docs.bamdude.top/) (MkDocs), in English and Ukrainian. | |
+| **[bamdude.top](https://github.com/kainpl/bamdude.top)** · **[docs.bamdude.top](https://github.com/kainpl/docs.bamdude.top)** | The [landing page](https://bamdude.top/) (Astro) and the [documentation site](https://docs.bamdude.top/) (Astro Starlight), in English and Ukrainian. | |
 | **[BamDude Cloud](https://cloud.bamdude.top/)** | An opt-in hosted portal. A paired farm reports the printers it chose to publish, the events worth knowing and a camera frame on request. One-way by design — nothing prints from the portal. | |
 
 ---
@@ -61,6 +62,7 @@ AGPL-3.0, no paid tiers, no pro edition — and has grown into a handful of repo
 
 | Project | What it is |
 |---|---|
+| **[Inkwell](https://github.com/kainpl/inkwell)** | A desktop Markdown editor for Windows, Linux and macOS: write right in the rendered document or in the source, with tables, formulas and Mermaid diagrams live, and offline spell checking in English and Ukrainian. Tauri; MIT. [Download](https://github.com/kainpl/inkwell/releases/latest). |
 | **[swapHub](https://github.com/kainpl/swapHub)** | A plate-swap queue generator for the Bambu Lab A1 Mini: set the order and repeats of the plates and get a `.swap.3mf` — fully local, in the browser or as an Electron app. |
 
 ---
@@ -93,7 +95,7 @@ AGPL-3.0, no paid tiers, no pro edition — and has grown into a handful of repo
 
 | | |
 |---|---|
-| **[DrukArmy](https://drukarmy.org.ua/ua)** | Ukraine's largest volunteer 3D-printing community, printing for the front line. BamDude was born in this workshop — and if you have a printer, there is useful work waiting for it: **[join](https://app.drukarmy.org.ua/inv/ujnv7w8i)**. |
+| **[PrintArmy](https://drukarmy.org.ua/ua)** (ДрукАрмія) | Ukraine's largest volunteer 3D-printing community, printing for the front line. BamDude was born in this workshop — and if you have a printer, there is useful work waiting for it: **[join](https://app.drukarmy.org.ua/inv/ujnv7w8i)**. |
 | **[Dragons of Defense](https://dragons.in.ua/)** | A volunteer 3D-printing initiative: a 24/7 print farm making plastic gear for Ukraine's defense forces, with fully transparent finances. |
 | **[AdditHub](https://addithub.com/)** | Ukraine's 3D-printing marketplace: post a job and verified makers place blind bids — FDM, SLA and SLS printing, 3D modelling and post-processing. |
 
