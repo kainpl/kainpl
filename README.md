@@ -98,6 +98,7 @@ AGPL-3.0, no paid tiers, no pro edition — and has grown into a handful of repo
 | **[PrintArmy](https://drukarmy.org.ua/ua)** (ДрукАрмія) | Ukraine's largest volunteer 3D-printing community, printing for the front line. BamDude was born in this workshop — and if you have a printer, there is useful work waiting for it: **[join](https://app.drukarmy.org.ua/inv/ujnv7w8i)**. |
 | **[Dragons of Defense](https://dragons.in.ua/)** | A volunteer 3D-printing initiative: a 24/7 print farm making plastic gear for Ukraine's defense forces, with fully transparent finances. |
 | **[AdditHub](https://addithub.com/)** | Ukraine's 3D-printing marketplace: post a job and verified makers place blind bids — FDM, SLA and SLS printing, 3D modelling and post-processing. |
+| **[Kotushkin](https://kotushkin.com/)** (Котушкін) | Filament prices across Ukraine's 3D-printing shops: per kilogram, with stock and discounts. It sells nothing itself and takes no commission. Also the makers of a BamDude integration, in the farm's Inventory page from the next release. |
 
 ---
 
